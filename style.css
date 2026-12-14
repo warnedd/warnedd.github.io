@@ -453,3 +453,15 @@ a:focus-visible, button:focus-visible {
   .hero__glow { width: 460px; height: 460px; right: -40%; }
   .btn { padding: 13px 24px; }
 }
+
+/* Responsive portfolio improvements */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+}
